@@ -4,6 +4,23 @@
 <h3 align="center">Flutter Developer @ TxLabz from Lahore, Pakistan</h3>
 <hr/> 
 
+
+<!-- Featured Product: Bina -->
+<h2>🚀 Featured Product — Bina</h2>
+
+**Your Mac can be your CI.**
+
+I built [Bina](https://farhanali-98.github.io/bina-site/) to simplify mobile CI/CD by turning your own Mac into a build and distribution machine.
+
+- **Frameworks:** Flutter, React Native, Expo and native Android & iOS.
+- **Distribution:** TestFlight, Google Play, Firebase and Slack.
+- **Self-hosted:** No cloud build minutes. No YAML.
+- **Early access:** Free for the first 100 developers.
+
+[![Explore Bina](https://img.shields.io/badge/Explore%20Bina-Mobile%20CI%2FCD-2563EB?style=for-the-badge&logo=apple&logoColor=white)](https://farhanali-98.github.io/bina-site/)
+
+<hr/>
+
 <!-- Who I am Section -->
 <h2 align="left">Who am I<img src="https://media.giphy.com/media/pDh3IDoUswmZrqdRip/giphy.gif" height="27px" width="25px"></h2>
 
