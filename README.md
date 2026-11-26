@@ -1,94 +1,59 @@
-<!-- Intor -->
-<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" height="35px" width="35px">, I'm Farhan Ali :octocat: </h1>
-<!-- Tagline -->
-<h3 align="center">Flutter Developer @ TxLabz from Lahore, Pakistan</h3>
-<hr/> 
+<h1 align="center">Farhan Ali</h1>
+<h3 align="center">Software Engineer · Mobile Engineering · Developer Tools</h3>
+<p align="center">
+  <a href="https://github.com/FarhanAli-98">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/farhan-ali-64a254209">LinkedIn</a> ·
+  <a href="https://x.com/Farhanh6xt">X</a>
+</p>
 
+## About me
 
-<!-- Featured Product: Bina -->
-<h2>🚀 Featured Product — Bina</h2>
+I build mobile applications and developer tools, with a focus on clean architecture, reliable delivery workflows and practical automation. Based in Pakistan, I work with Flutter and Dart, backend integrations and scalable application architecture.
 
-**Your Mac can be your CI.**
+## Featured products
 
-I built [Bina](https://farhanali-98.github.io/bina-site/) to simplify mobile CI/CD by turning your own Mac into a build and distribution machine.
+### Bina — Your Mac can be your CI
+
+<a href="https://farhanali-98.github.io/bina-site/"><img src="https://raw.githubusercontent.com/FarhanAli-98/bina-site/main/assets/img/og-100.png" alt="Bina — mobile CI/CD" width="100%"></a>
+
+Self-hosted mobile CI/CD that builds Android and iOS applications on your own Mac and distributes them to your testers and release channels.
 
 - **Frameworks:** Flutter, React Native, Expo and native Android & iOS.
 - **Distribution:** TestFlight, Google Play, Firebase and Slack.
-- **Self-hosted:** No cloud build minutes. No YAML.
+- **Build workflow:** No cloud build minutes. No YAML.
 - **Early access:** Free for the first 100 developers.
 
-[![Explore Bina](https://img.shields.io/badge/Explore%20Bina-Mobile%20CI%2FCD-2563EB?style=for-the-badge&logo=apple&logoColor=white)](https://farhanali-98.github.io/bina-site/)
+[![Explore Bina](https://img.shields.io/badge/Explore%20Bina-Website-2563EB?style=for-the-badge&logo=apple&logoColor=white)](https://farhanali-98.github.io/bina-site/)
 
-<hr/>
+### Vaulta — Every download, precisely managed
 
-<!-- Who I am Section -->
-<h2 align="left">Who am I<img src="https://media.giphy.com/media/pDh3IDoUswmZrqdRip/giphy.gif" height="27px" width="25px"></h2>
+<table>
+<tr>
+<td width="160" align="center"><a href="https://nomixee.github.io/vaulta/"><img src="https://raw.githubusercontent.com/Nomixee/vaulta/main/icon.png" alt="Vaulta app icon" width="128"></a></td>
+<td>
+A cross-platform download manager that brings files, supported video sites and torrents into one streamlined experience. Free, private and no account required.
+<br><br>
+<b>Highlights:</b> parallel downloads, pause and resume, browser integration and device-local downloads.
+<br><br>
+<b>Platforms:</b> Android, iOS, macOS, Windows and Ubuntu (features vary by platform).
+</td>
+</tr>
+</table>
 
-- 💻 I am currently working as a flutter developer.
-- 🌱 Learning Swift and SwiftUI for iOS App Development.
-- ✨ Love researching better architectures and their implementation.
-- 📢 Try to inspire students into learning skills and share my knowledge with them
-- 🎯 A major goal is to help students with flutter
-<!-- 
-<h2 align="center"> Let's Connect <img src="https://media.giphy.com/media/jOz35yxbuhvVQDKrce/giphy.gif" height="30px" width="30px"></h2>
+[![Explore Vaulta](https://img.shields.io/badge/Explore%20Vaulta-Website-0F766E?style=for-the-badge)](https://nomixee.github.io/vaulta/)
 
-<div align="center">
-      <a href="https://github.com/ShahzadUmarBaig/">
-        <img src="https://img.shields.io/badge/Github-211F1F?style=for-the-badge&logo=GitHub&logoColor=ffffff">
-      </a>
-      <a href="https://www.linkedin.com/in/shahzadubaig/">
-        <img src="https://img.shields.io/badge/Linkedin-0077B5?style=for-the-badge&logo=Linkedin&logoColor=ffffff">
-      </a>
-      <a href="https://web.facebook.com/ShahzadUmarBaig/?_rdc=1&_rdr">
-        <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=Facebook&logoColor=ffffff">
-      </a>
-      <a href="mailto:ShahzadUBaig@gmail.com">
-        <img src="https://img.shields.io/badge/Gmail-D44638?style=for-the-badge&logo=gmail&logoColor=ffffff">
-      </a>
-      <a href="https://stackoverflow.com/users/14641365/shahzad-umar-baig">
-        <img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" />
-      </a>
-      <a href="https://shahzadumarbaig.medium.com/">
-        <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
-      </a>
-</div>
+## Engineering toolkit
 
-<!-- Some Acomplishments Section-->
-<!-- <h2 align="left">Some Acomplishments<img src="https://media.giphy.com/media/4KgqTAyBHBvNmjeuGE/giphy.gif" height="30px" width="30px"></h2>
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-- 🥇 Certified Flutter Developer from London App Brewery
-- 🥈 Ex Core Team Member @ Developer Students Club SMIU by Google
-- 🥉 Ex Beta Microsoft Learn Student Ambassador
-- 🏅 Conducted boot camps on flutter for different communities -->
+**Mobile architecture:** Clean Architecture · Repository Pattern · Riverpod · BLoC · Provider
 
-<!-- Tools and Technology Section -->
-<!-- <h2 align="center">Tools and Technologies 🛠</h2>
-<div align="center">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=git&logoColor=white" />
-<br>
-<br> 
-<!--   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShahzadUmarBaig&theme=dark&layout=compact&langs_count=20&hide_title=true"/>
-</div>
+**Areas of interest:** Mobile CI/CD · Developer experience · Application performance · AI and automation
 
-<!-- Github Stats Section -->
-<!-- <h2 align="center">Github Stats ⚡</h2>
-<p align=center>
-  <div align=center>
-    <a href="https://github.com/ShahzadUmarBaig/github-readme-streak-stats" title="Go to Source">
-      <img align="center" width="45%" src="https://github-readme-streak-stats.herokuapp.com/?user=ShahzadUmarBaig&theme=react&border=61dafb&hide_border=true" alt="ShahzadUmarBaig" />
-    </a>
-    <a href="https://github.com/ShahzadUmarBaig/github-readme-stats" title="Go to Source">
-      <img align="center" width="45%" src="https://github-readme-stats.vercel.app/api?username=ShahzadUmarBaig&show_icons=true&theme=react&border_color=61dafb&hide_border=true" />
-    </a>
-  </div>
-</p>
+## Currently building
 
-<!-- My Contribution Section -->
-<!-- <h2 align="left">Here are my Contributions <img src="https://media.giphy.com/media/f7Ox8bCtiirhtPXR1h/giphy.gif" height="50px" width="50px"></h2>
- -->
-<!-- ![snake gif](https://github.com/ShahzadUmarBaig/ShahzadUmarBaig/blob/output/github-contribution-grid-snake.svg) -->
+Developer tools that simplify everyday engineering workflows, and exploring better ways to deliver reliable mobile software.
+
