@@ -10,13 +10,13 @@
 
 ## Products I'm building
 
-### Bina — Stop renting build minutes. Start using your Mac.
+### Arena — Stop renting build minutes. Start using your Mac.
 
-<a href="https://farhanali-98.github.io/bina-site/"><img src="https://raw.githubusercontent.com/FarhanAli-98/bina-site/main/assets/img/og-100.png" alt="Bina — self-hosted mobile CI/CD, free for the first 100 developers" width="100%"></a>
+<a href="https://farhanali-98.github.io/arena-site/"><img src="https://raw.githubusercontent.com/FarhanAli-98/arena-site/main/assets/img/og-arena.png" alt="Arena — self-hosted mobile CI/CD, free for the first 100 developers" width="100%"></a>
 
 Why pay for cloud CI when you already own a powerful build machine?
 
-**Bina turns your Mac into a self-hosted mobile CI/CD server.** Build Android and iOS apps and deliver them to your team and testers without managing YAML pipelines or buying cloud build minutes.
+**Arena turns your Mac into a self-hosted mobile CI/CD server.** Build Android and iOS apps and deliver them to your team and testers without managing YAML pipelines or buying cloud build minutes.
 
 | Build | Distribute |
 | :--- | :--- |
@@ -24,14 +24,14 @@ Why pay for cloud CI when you already own a powerful build machine?
 | Native Android & iOS | Firebase · Slack |
 
 <p align="center">
-  <a href="https://farhanali-98.github.io/bina-site/"><img src="https://img.shields.io/badge/Get%20early%20access-Free%20for%20the%20first%20100%20developers-2563EB?style=for-the-badge" alt="Get free early access to Bina"></a>
+  <a href="https://farhanali-98.github.io/arena-site/"><img src="https://img.shields.io/badge/Get%20early%20access-Free%20for%20the%20first%20100%20developers-2563EB?style=for-the-badge" alt="Get free early access to Arena"></a>
 </p>
 
 <details>
-<summary>See Bina in action</summary>
+<summary>See Arena in action</summary>
 <br>
-<img src="https://raw.githubusercontent.com/FarhanAli-98/bina-site/main/assets/img/workflows.jpg" alt="Bina workflow interface" width="100%">
-<img src="https://raw.githubusercontent.com/FarhanAli-98/bina-site/main/assets/img/start-build.jpg" alt="Starting a mobile build in Bina" width="100%">
+<img src="https://raw.githubusercontent.com/FarhanAli-98/arena-site/main/assets/img/workflows.jpg" alt="Arena workflow interface" width="100%">
+<img src="https://raw.githubusercontent.com/FarhanAli-98/arena-site/main/assets/img/start-build.jpg" alt="Starting a mobile build in Arena" width="100%">
 </details>
 
 ---
@@ -79,4 +79,4 @@ I'm a software engineer based in Pakistan with around five years of mobile devel
 ---
 
 <p align="center"><b>Building in public. Learning continuously. Shipping useful software.</b></p>
-<p align="center">Trying Bina or Vaulta? I'd love your feedback. <a href="https://x.com/Farhanh6xt">Let's connect on X.</a></p>
+<p align="center">Trying Arena or Vaulta? I'd love your feedback. <a href="https://x.com/Farhanh6xt">Let's connect on X.</a></p>
